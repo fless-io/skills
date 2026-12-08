@@ -36,8 +36,11 @@ the production API.
 | Dallas, TX |  |
 | Daytona Beach, FL |  |
 | Durham, NC |  |
+| Ellicott City, MD |  |
+| Fairfax, VA |  |
 | Fort Lauderdale, FL |  |
 | Frederick, MD |  |
+| Gaithersburg, MD |  |
 | Greensboro, NC |  |
 | Greenville, SC |  |
 | Hampton, VA |  |
@@ -48,13 +51,16 @@ the production API.
 | Kissimmee, FL |  |
 | Knoxville, TN |  |
 | Leesburg, VA |  |
+| Macon, GA |  |
 | Manhattan, NY |  |
 | Marietta, GA |  |
+| McLean, VA |  |
 | Memphis, TN |  |
 | Miami, FL |  |
 | Miami Beach, FL |  |
 | Naples, FL |  |
 | Nashville, TN |  |
+| Norfolk, VA |  |
 | Orlando, FL |  |
 | Philadelphia, PA |  |
 | Phoenix, AZ |  |
@@ -62,6 +68,7 @@ the production API.
 | Queens, NY |  |
 | Raleigh, NC |  |
 | Reno, NV |  |
+| Reston, VA |  |
 | Richmond, VA |  |
 | Rockville, MD |  |
 | San Diego, CA |  |

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.30.0 (2026-12-08) fless-apartment-hunt
+- Coverage sync release: 7 cities now live: norfolk-va macon-ga fairfax-va reston-va mclean-va gaithersburg-md ellicott-city-md.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.36.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.29.0 (2026-12-07) fless-apartment-hunt
 - Coverage sync release: knoxville-tn, marietta-ga now live; listing copy changed (tagline/name/state).
 - CITIES.md + all README city tables + package descriptions regenerated
