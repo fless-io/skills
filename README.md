@@ -46,8 +46,10 @@ the production API.
 | Kernersville, NC |  |
 | Key Biscayne, FL |  |
 | Kissimmee, FL |  |
+| Knoxville, TN |  |
 | Leesburg, VA |  |
 | Manhattan, NY |  |
+| Marietta, GA |  |
 | Memphis, TN |  |
 | Miami, FL |  |
 | Miami Beach, FL |  |

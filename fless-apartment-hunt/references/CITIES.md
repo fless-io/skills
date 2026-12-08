@@ -34,8 +34,10 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Kernersville, NC** (slug `kernersville`, city_id 61): Crossroads living between Greensboro and Winston Salem
 - **Key Biscayne, FL** (slug `key-biscayne`, city_id 59): Island village where golf carts outnumber cars
 - **Kissimmee, FL** (slug `kissimmee`, city_id 54): Lake Toho bass, theme park minutes, real Florida
+- **Knoxville, TN** (slug `knoxville-tn`, city_id 89): Tennessee River apartments with Smoky Mountain foothill views
 - **Leesburg, VA** (slug `leesburg`, city_id 6): Historic charm meets modern convenience in Loudoun County, 35 miles west of DC.
 - **Manhattan, NY** (slug `manhattan`, city_id 72): Skyline canyons, Central Park heart, 24/7 energy
+- **Marietta, GA** (slug `marietta-ga`, city_id 90): Historic square, Kennesaw Mountain trails, leafy neighborhood charm
 - **Memphis, TN** (slug `memphis`, city_id 66): Beale Street beats, dry-rub ribs, mighty river
 - **Miami, FL** (slug `miami`, city_id 29): Biscayne blue, Wynwood colors, Latin nights
 - **Miami Beach, FL** (slug `miami-beach`, city_id 52): Oceanfront Art Deco living with Latin rhythm
