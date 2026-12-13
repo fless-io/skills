@@ -45,6 +45,7 @@ the production API.
 | Fort Lauderdale, FL |  |
 | Frederick, MD |  |
 | Frisco, TX |  |
+| Gainesville, FL |  |
 | Gaithersburg, MD |  |
 | Gilbert, AZ |  |
 | Glendale, AZ |  |

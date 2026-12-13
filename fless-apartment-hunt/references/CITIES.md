@@ -33,6 +33,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Fort Lauderdale, FL** (slug `fort-lauderdale`, city_id 40): Canals, yachts, Las Olas Boulevard, waterfront living
 - **Frederick, MD** (slug `frederick`, city_id 14): Clustered spires, Carroll Creek trails, Catoctin foothills
 - **Frisco, TX** (slug `frisco-tx`, city_id 106): Starwood streets near Stonebriar shopping and North Texas sports
+- **Gainesville, FL** (slug `gainesville-fl`, city_id 111): Oak-canopied neighborhoods, lakes, and college-town energy
 - **Gaithersburg, MD** (slug `gaithersburg-md`, city_id 96): Diverse Maryland suburb anchored by NIST and Metro access
 - **Gilbert, AZ** (slug `gilbert-az`, city_id 100): Sonoran sunsets, Agritopia strawberries, and Farmland Preserve views
 - **Glendale, AZ** (slug `glendale-az`, city_id 107): Sonoran Desert living beneath White Tank Mountain vistas
