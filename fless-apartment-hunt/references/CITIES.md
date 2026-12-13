@@ -8,6 +8,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Annapolis, MD** (slug `annapolis`, city_id 13): Naval Academy backyard, Chesapeake Bay sailing
 - **Arlington, VA** (slug `arlington`, city_id 18): DC-adjacent urban living with unmatched Metro transit, nightlife, and career access
 - **Atlanta, GA** (slug `atlanta`, city_id 31): City in a forest, Peachtree connects everything
+- **Augusta, GA** (slug `augusta-ga`, city_id 104): Magnolia shade, Savannah Riverfront living, the Masters legacy nearby
 - **Baltimore, MD** (slug `baltimore`, city_id 24): Charm City living with distinct neighborhoods, world-class harbor, and Chesapeake Bay access
 - **Bethesda, MD** (slug `bethesda`, city_id 47): NIH campus, Walter Reed, Red Line lifestyle
 - **Boston, MA** (slug `boston`, city_id 39): Cobblestones meet CRISPR, harbor meets Kendall, T connects all

@@ -20,6 +20,7 @@ the production API.
 | Annapolis, MD |  |
 | Arlington, VA |  |
 | Atlanta, GA |  |
+| Augusta, GA |  |
 | Baltimore, MD |  |
 | Bethesda, MD |  |
 | Boston, MA |  |
