@@ -32,6 +32,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Greensboro, NC** (slug `greensboro`, city_id 85): A&T pride, Woolworth history, greenway life
 - **Greenville, SC** (slug `greenville`, city_id 79): Reedy River falls, Swamp Rabbit Trail, Blue Ridge foothills
 - **Hampton, VA** (slug `hampton`, city_id 22): Waterfront Hampton Roads living with deep history and coastal charm
+- **Henderson, NV** (slug `henderson-nv`, city_id 99): Red Rock views and desert foothill living
 - **Houston, TX** (slug `houston`, city_id 75): Bayou city, energy capital, global kitchen, no zoning
 - **Jacksonville, FL** (slug `jacksonville`, city_id 32): Ortega to Duval, river to beach
 - **Kernersville, NC** (slug `kernersville`, city_id 61): Crossroads living between Greensboro and Winston Salem

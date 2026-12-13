@@ -44,6 +44,7 @@ the production API.
 | Greensboro, NC |  |
 | Greenville, SC |  |
 | Hampton, VA |  |
+| Henderson, NV |  |
 | Houston, TX |  |
 | Jacksonville, FL |  |
 | Kernersville, NC |  |
