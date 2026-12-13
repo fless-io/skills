@@ -35,6 +35,7 @@ the production API.
 | Chattanooga, TN |  |
 | Chesapeake, VA |  |
 | Chicago, IL |  |
+| Clearwater, FL |  |
 | Columbia, SC |  |
 | Columbus, GA |  |
 | Dallas, TX |  |
