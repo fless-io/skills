@@ -17,6 +17,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Charleston, SC** (slug `charleston`, city_id 77): Cobblestones, steeples, salt marsh, live oaks
 - **Charlotte, NC** (slug `charlotte`, city_id 35): Uptown skyline, mountain drives, coastal weekends
 - **Charlottesville, VA** (slug `charlottesville`, city_id 20): University town charm in the foothills of the Blue Ridge Mountains
+- **Chattanooga, TN** (slug `chattanooga-tn`, city_id 103): Southside lofts with Tennessee River views
 - **Chesapeake, VA** (slug `chesapeake`, city_id 21): Spacious Hampton Roads living with great schools and outdoor recreation
 - **Chicago, IL** (slug `chicago`, city_id 3): Big-city energy, neighborhood soul
 - **Columbia, SC** (slug `columbia`, city_id 78): Three rivers, one campus, famously hot capital

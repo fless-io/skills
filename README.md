@@ -29,6 +29,7 @@ the production API.
 | Charleston, SC |  |
 | Charlotte, NC |  |
 | Charlottesville, VA |  |
+| Chattanooga, TN |  |
 | Chesapeake, VA |  |
 | Chicago, IL |  |
 | Columbia, SC |  |
