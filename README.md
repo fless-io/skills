@@ -50,6 +50,7 @@ the production API.
 | Key Biscayne, FL |  |
 | Kissimmee, FL |  |
 | Knoxville, TN |  |
+| Las Vegas, NV |  |
 | Leesburg, VA |  |
 | Macon, GA |  |
 | Manhattan, NY |  |
