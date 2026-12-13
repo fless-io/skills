@@ -46,6 +46,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Manhattan, NY** (slug `manhattan`, city_id 72): Skyline canyons, Central Park heart, 24/7 energy
 - **Marietta, GA** (slug `marietta-ga`, city_id 90): Historic square, Kennesaw Mountain trails, leafy neighborhood charm
 - **McLean, VA** (slug `mclean-va`, city_id 95): Potomac Palisades, embassy enclaves, leafy commuter streets
+- **Melbourne, FL** (slug `melbourne-fl`, city_id 102): Space Coast breezes, lagoon living, and easy beach days
 - **Memphis, TN** (slug `memphis`, city_id 66): Beale Street beats, dry-rub ribs, mighty river
 - **Mesa, AZ** (slug `mesa-az`, city_id 101): Red Mountain backdrop shapes sun-drenched neighborhood living
 - **Miami, FL** (slug `miami`, city_id 29): Biscayne blue, Wynwood colors, Latin nights

@@ -58,6 +58,7 @@ the production API.
 | Manhattan, NY |  |
 | Marietta, GA |  |
 | McLean, VA |  |
+| Melbourne, FL |  |
 | Memphis, TN |  |
 | Mesa, AZ |  |
 | Miami, FL |  |
