@@ -81,6 +81,7 @@ the production API.
 | Reno, NV |  |
 | Reston, VA |  |
 | Richmond, VA |  |
+| Roanoke, VA |  |
 | Rockville, MD |  |
 | San Diego, CA |  |
 | Santa Clara, CA |  |
