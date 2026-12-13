@@ -33,6 +33,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Frisco, TX** (slug `frisco-tx`, city_id 106): Starwood streets near Stonebriar shopping and North Texas sports
 - **Gaithersburg, MD** (slug `gaithersburg-md`, city_id 96): Diverse Maryland suburb anchored by NIST and Metro access
 - **Gilbert, AZ** (slug `gilbert-az`, city_id 100): Sonoran sunsets, Agritopia strawberries, and Farmland Preserve views
+- **Glendale, AZ** (slug `glendale-az`, city_id 107): Sonoran Desert living beneath White Tank Mountain vistas
 - **Greensboro, NC** (slug `greensboro`, city_id 85): A&T pride, Woolworth history, greenway life
 - **Greenville, SC** (slug `greenville`, city_id 79): Reedy River falls, Swamp Rabbit Trail, Blue Ridge foothills
 - **Hampton, VA** (slug `hampton`, city_id 22): Waterfront Hampton Roads living with deep history and coastal charm

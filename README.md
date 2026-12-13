@@ -45,6 +45,7 @@ the production API.
 | Frisco, TX |  |
 | Gaithersburg, MD |  |
 | Gilbert, AZ |  |
+| Glendale, AZ |  |
 | Greensboro, NC |  |
 | Greenville, SC |  |
 | Hampton, VA |  |
