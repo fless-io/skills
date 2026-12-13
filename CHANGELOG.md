@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.53.0 (2026-12-13) fless-apartment-hunt
+- Coverage sync release: coverage sync: republish after the pipeline fix (21 cities now live since the last good release).
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.59.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.52.0 (2026-12-13) fless-apartment-hunt
 - Coverage sync release: 21 cities now live: alpharetta-ga athens-ga augusta-ga cape-coral-fl chandler-az chattanooga-tn clearwater-fl frisco-tx gainesville-fl gilbert-az glendale-az henderson-nv lakeland-fl las-vegas-nv melbourne-fl mesa-az roanoke-va sarasota-fl tallahassee-fl tempe-az williamsburg-va.
 - CITIES.md + all README city tables + package descriptions regenerated
