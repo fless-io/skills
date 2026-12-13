@@ -30,6 +30,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Fairfax, VA** (slug `fairfax-va`, city_id 93): Historic courthouse square amid tree-lined Northern Virginia neighborhoods
 - **Fort Lauderdale, FL** (slug `fort-lauderdale`, city_id 40): Canals, yachts, Las Olas Boulevard, waterfront living
 - **Frederick, MD** (slug `frederick`, city_id 14): Clustered spires, Carroll Creek trails, Catoctin foothills
+- **Frisco, TX** (slug `frisco-tx`, city_id 106): Starwood streets near Stonebriar shopping and North Texas sports
 - **Gaithersburg, MD** (slug `gaithersburg-md`, city_id 96): Diverse Maryland suburb anchored by NIST and Metro access
 - **Gilbert, AZ** (slug `gilbert-az`, city_id 100): Sonoran sunsets, Agritopia strawberries, and Farmland Preserve views
 - **Greensboro, NC** (slug `greensboro`, city_id 85): A&T pride, Woolworth history, greenway life

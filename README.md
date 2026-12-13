@@ -42,6 +42,7 @@ the production API.
 | Fairfax, VA |  |
 | Fort Lauderdale, FL |  |
 | Frederick, MD |  |
+| Frisco, TX |  |
 | Gaithersburg, MD |  |
 | Gilbert, AZ |  |
 | Greensboro, NC |  |
