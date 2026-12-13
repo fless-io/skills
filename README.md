@@ -100,6 +100,7 @@ the production API.
 | Virginia Beach, VA |  |
 | Washington, DC |  |
 | West Palm Beach, FL |  |
+| Williamsburg, VA |  |
 
 <!-- city-coverage:end -->
 

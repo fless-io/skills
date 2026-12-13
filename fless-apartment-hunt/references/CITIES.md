@@ -88,6 +88,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Virginia Beach, VA** (slug `virginia-beach`, city_id 23): Coastal Virginia living: beachfront apartments, boardwalks, and ocean breezes
 - **Washington, DC** (slug `washington`, city_id 26): Grid streets, traffic circles, power corridors
 - **West Palm Beach, FL** (slug `west-palm-beach`, city_id 84): Mediterranean charm, Northwood arts, intracoastal sunsets
+- **Williamsburg, VA** (slug `williamsburg-va`, city_id 116): York River breezes meet Virginia college town charm
 
 ## Coming soon (waitlist only, hunts cannot start)
 
