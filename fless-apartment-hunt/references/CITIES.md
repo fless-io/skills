@@ -29,6 +29,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Fort Lauderdale, FL** (slug `fort-lauderdale`, city_id 40): Canals, yachts, Las Olas Boulevard, waterfront living
 - **Frederick, MD** (slug `frederick`, city_id 14): Clustered spires, Carroll Creek trails, Catoctin foothills
 - **Gaithersburg, MD** (slug `gaithersburg-md`, city_id 96): Diverse Maryland suburb anchored by NIST and Metro access
+- **Gilbert, AZ** (slug `gilbert-az`, city_id 100): Sonoran sunsets, Agritopia strawberries, and Farmland Preserve views
 - **Greensboro, NC** (slug `greensboro`, city_id 85): A&T pride, Woolworth history, greenway life
 - **Greenville, SC** (slug `greenville`, city_id 79): Reedy River falls, Swamp Rabbit Trail, Blue Ridge foothills
 - **Hampton, VA** (slug `hampton`, city_id 22): Waterfront Hampton Roads living with deep history and coastal charm
