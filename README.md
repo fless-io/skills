@@ -17,6 +17,7 @@ the production API.
 | ✅ Live now | 🚧 Coming soon |
 |---|---|
 | Alexandria, VA |  |
+| Alpharetta, GA |  |
 | Annapolis, MD |  |
 | Arlington, VA |  |
 | Athens, GA |  |

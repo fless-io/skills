@@ -5,6 +5,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 ## Live now (hunts can start)
 
 - **Alexandria, VA** (slug `alexandria`, city_id 17): Historic Old Town, Potomac waterfront, Metro to DC
+- **Alpharetta, GA** (slug `alpharetta-ga`, city_id 115): North Georgia tech corridor with relaxed suburban charm
 - **Annapolis, MD** (slug `annapolis`, city_id 13): Naval Academy backyard, Chesapeake Bay sailing
 - **Arlington, VA** (slug `arlington`, city_id 18): DC-adjacent urban living with unmatched Metro transit, nightlife, and career access
 - **Athens, GA** (slug `athens-ga`, city_id 109): From Baxter to Skyline music drifts over green hills
