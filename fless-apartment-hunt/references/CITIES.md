@@ -68,6 +68,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Rockville, MD** (slug `rockville`, city_id 27): Live central to DC from King Farm to West Side
 - **San Diego, CA** (slug `san-diego`, city_id 73): Surf mornings, burrito runs, endless perfect weather
 - **Santa Clara, CA** (slug `santa-clara`, city_id 74): The heart of Silicon Valley living
+- **Sarasota, FL** (slug `sarasota-fl`, city_id 105): Bayfront living near Gulf Coast beaches and island neighborhoods
 - **Savannah, GA** (slug `savannah`, city_id 81): Historic squares beneath moss draped live oaks
 - **Silver Spring, MD** (slug `silver-spring`, city_id 28): Urban charm meets nature near DC
 - **St. Petersburg, FL** (slug `st-petersburg`, city_id 83): Bay breezes, mural miles, endless sunshine

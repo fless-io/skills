@@ -80,6 +80,7 @@ the production API.
 | Rockville, MD |  |
 | San Diego, CA |  |
 | Santa Clara, CA |  |
+| Sarasota, FL |  |
 | Savannah, GA |  |
 | Silver Spring, MD |  |
 | St. Petersburg, FL |  |

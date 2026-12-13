@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.38.0 (2026-12-13) fless-apartment-hunt
+- Coverage sync release: augusta-ga, chattanooga-tn, gilbert-az, henderson-nv, las-vegas-nv, melbourne-fl, mesa-az, sarasota-fl now live; listing copy changed (tagline/name/state).
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.44.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.37.0 (2026-12-13) fless-apartment-hunt
 - Coverage sync release: augusta-ga, chattanooga-tn, gilbert-az, henderson-nv, las-vegas-nv, melbourne-fl, mesa-az now live; listing copy changed (tagline/name/state).
 - CITIES.md + all README city tables + package descriptions regenerated
