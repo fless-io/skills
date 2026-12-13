@@ -59,6 +59,7 @@ the production API.
 | Key Biscayne, FL |  |
 | Kissimmee, FL |  |
 | Knoxville, TN |  |
+| Lakeland, FL |  |
 | Las Vegas, NV |  |
 | Leesburg, VA |  |
 | Macon, GA |  |

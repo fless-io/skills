@@ -47,6 +47,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Key Biscayne, FL** (slug `key-biscayne`, city_id 59): Island village where golf carts outnumber cars
 - **Kissimmee, FL** (slug `kissimmee`, city_id 54): Lake Toho bass, theme park minutes, real Florida
 - **Knoxville, TN** (slug `knoxville-tn`, city_id 89): Tennessee River apartments with Smoky Mountain foothill views
+- **Lakeland, FL** (slug `lakeland-fl`, city_id 113): Lakeside apartments near citrus groves and historic Munn Park
 - **Las Vegas, NV** (slug `las-vegas-nv`, city_id 98): Desert apartments framed by mountains and neon nights
 - **Leesburg, VA** (slug `leesburg`, city_id 6): Historic charm meets modern convenience in Loudoun County, 35 miles west of DC.
 - **Macon, GA** (slug `macon-ga`, city_id 92): Ocmulgee riverside neighborhoods shaped by Southern music history
