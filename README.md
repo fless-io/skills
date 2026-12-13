@@ -29,6 +29,7 @@ the production API.
 | Brandon, FL |  |
 | Brooklyn, NY |  |
 | Burlington, NC |  |
+| Cape Coral, FL |  |
 | Chandler, AZ |  |
 | Charleston, SC |  |
 | Charlotte, NC |  |

@@ -17,6 +17,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Brandon, FL** (slug `brandon`, city_id 57): Major mall hub, Tampa minutes, suburban affordability
 - **Brooklyn, NY** (slug `brooklyn`, city_id 86): Borough of brownstones, bridges, and boundless hustle
 - **Burlington, NC** (slug `burlington`, city_id 63): Textile heritage, Haw River trails, Triangle access
+- **Cape Coral, FL** (slug `cape-coral-fl`, city_id 117): Caloosahatchee waterfront apartments with canal boat docks
 - **Chandler, AZ** (slug `chandler-az`, city_id 108): Sun Lakes golf and Intel offices near desert homes
 - **Charleston, SC** (slug `charleston`, city_id 77): Cobblestones, steeples, salt marsh, live oaks
 - **Charlotte, NC** (slug `charlotte`, city_id 35): Uptown skyline, mountain drives, coastal weekends
