@@ -80,6 +80,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **St. Petersburg, FL** (slug `st-petersburg`, city_id 83): Bay breezes, mural miles, endless sunshine
 - **Suffolk, VA** (slug `suffolk`, city_id 82): Peanut country beside the Great Dismal Swamp
 - **Tampa, FL** (slug `tampa`, city_id 34): Sun, sand, and city living by the bay
+- **Tempe, AZ** (slug `tempe-az`, city_id 112): ASU energy, Salt River trails, and desert vistas
 - **Towson, MD** (slug `towson`, city_id 46): Campus energy, downtown high-rises, tree-lined streets
 - **Virginia Beach, VA** (slug `virginia-beach`, city_id 23): Coastal Virginia living: beachfront apartments, boardwalks, and ocean breezes
 - **Washington, DC** (slug `washington`, city_id 26): Grid streets, traffic circles, power corridors
