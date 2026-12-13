@@ -83,6 +83,7 @@ Fless currently operates in **Arizona / California / District of Columbia / Flor
 - **Silver Spring, MD** (slug `silver-spring`, city_id 28): Urban charm meets nature near DC
 - **St. Petersburg, FL** (slug `st-petersburg`, city_id 83): Bay breezes, mural miles, endless sunshine
 - **Suffolk, VA** (slug `suffolk`, city_id 82): Peanut country beside the Great Dismal Swamp
+- **Tallahassee, FL** (slug `tallahassee-fl`, city_id 118): Red clay hills, old oaks, capital and college town
 - **Tampa, FL** (slug `tampa`, city_id 34): Sun, sand, and city living by the bay
 - **Tempe, AZ** (slug `tempe-az`, city_id 112): ASU energy, Salt River trails, and desert vistas
 - **Towson, MD** (slug `towson`, city_id 46): Campus energy, downtown high-rises, tree-lined streets

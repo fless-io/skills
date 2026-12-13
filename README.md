@@ -95,6 +95,7 @@ the production API.
 | Silver Spring, MD |  |
 | St. Petersburg, FL |  |
 | Suffolk, VA |  |
+| Tallahassee, FL |  |
 | Tampa, FL |  |
 | Tempe, AZ |  |
 | Towson, MD |  |
