@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.57.0 (2026-12-14) fless-apartment-hunt
+- Tools release: Agent-managed API keys (list_api_keys, create_api_key, revoke_api_key) and skill_version backwards compatibility for older skills.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.63.0).
+- Tools added: create_api_key, list_api_keys, revoke_api_key.
+
 ## 2.56.0 (2026-12-13) fless-apartment-hunt
 - Coverage sync release: Full end-to-end renter agent journey via MCP and REST.
 - CITIES.md + all README city tables + package descriptions regenerated
