@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.56.0 (2026-12-13) fless-apartment-hunt
+- Coverage sync release: Full end-to-end renter agent journey via MCP and REST.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.62.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.55.0 (2026-12-13) fless-apartment-hunt
 - Coverage sync release: coverage sync: full republish after the pipeline fixes.
 - CITIES.md + all README city tables + package descriptions regenerated
