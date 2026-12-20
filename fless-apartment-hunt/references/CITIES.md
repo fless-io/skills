@@ -1,6 +1,6 @@
 # City coverage (auto-generated from https://fless.io/api/v1/cities/listing)
 
-Fless currently operates in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Massachusetts / Maryland / North Carolina / Nevada / New York / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
+Fless currently operates in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Massachusetts / Maryland / North Carolina / Nevada / New York / Ohio / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
 
 ## Live now (hunts can start)
 
@@ -29,6 +29,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Clearwater, FL** (slug `clearwater-fl`, city_id 114): Gulf-side breezes and sunset piers define coastal living
 - **Columbia, SC** (slug `columbia`, city_id 78): Three rivers, one campus, famously hot capital
 - **Columbus, GA** (slug `columbus`, city_id 70): Urban whitewater, RiverWalk views, Fort Moore neighbors
+- **Columbus Ohio, OH** (slug `columbus-oh`, city_id 122): Scioto valley capital with campus energy and craft
 - **Dallas, TX** (slug `dallas`, city_id 88): Oil money skyline, arts district, taco trail Texas
 - **Daytona Beach, FL** (slug `daytona-beach`, city_id 56): Home of the 500, miles of drivable beach
 - **Denver, CO** (slug `denver-co`, city_id 119): Sunlit apartments, trails, breweries, and mountain views nearby

@@ -10,7 +10,7 @@ hand the human a link that pre-fills the entire hunt form.
 
 <!-- city-coverage:start -->
 
-Fless currently runs apartment hunts in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Massachusetts / Maryland / North Carolina / Nevada / New York / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
+Fless currently runs apartment hunts in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Massachusetts / Maryland / North Carolina / Nevada / New York / Ohio / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
 The authoritative live list is [fless-apartment-hunt/references/CITIES.md](fless-apartment-hunt/references/CITIES.md), auto-generated from
 the production API.
 
@@ -41,6 +41,7 @@ the production API.
 | Clearwater, FL |  |
 | Columbia, SC |  |
 | Columbus, GA |  |
+| Columbus Ohio, OH |  |
 | Dallas, TX |  |
 | Daytona Beach, FL |  |
 | Denver, CO |  |
