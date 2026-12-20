@@ -40,6 +40,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Frisco, TX** (slug `frisco-tx`, city_id 106): Starwood streets near Stonebriar shopping and North Texas sports
 - **Gainesville, FL** (slug `gainesville-fl`, city_id 111): Oak-canopied neighborhoods, lakes, and college-town energy
 - **Gaithersburg, MD** (slug `gaithersburg-md`, city_id 96): Diverse Maryland suburb anchored by NIST and Metro access
+- **Germantown, MD** (slug `germantown-md`, city_id 121): Diverse upcounty Maryland community along the I-270 corridor
 - **Gilbert, AZ** (slug `gilbert-az`, city_id 100): Sonoran sunsets, Agritopia strawberries, and Farmland Preserve views
 - **Glendale, AZ** (slug `glendale-az`, city_id 107): Sonoran Desert living beneath White Tank Mountain vistas
 - **Greensboro, NC** (slug `greensboro`, city_id 85): A&T pride, Woolworth history, greenway life
