@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.59.0 (2026-12-20) fless-apartment-hunt
+- Coverage sync release: austin-tx now live.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.65.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.58.0 (2026-12-20) fless-apartment-hunt
 - Coverage sync release: denver-co now live; listing copy changed (tagline/name/state).
 - CITIES.md + all README city tables + package descriptions regenerated

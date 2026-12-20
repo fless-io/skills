@@ -11,6 +11,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Athens, GA** (slug `athens-ga`, city_id 109): From Baxter to Skyline music drifts over green hills
 - **Atlanta, GA** (slug `atlanta`, city_id 31): City in a forest, Peachtree connects everything
 - **Augusta, GA** (slug `augusta-ga`, city_id 104): Magnolia shade, Savannah Riverfront living, the Masters legacy nearby
+- **Austin, TX** (slug `austin-tx`, city_id 120): Where Hill Country meets live music and lakeside patios
 - **Baltimore, MD** (slug `baltimore`, city_id 24): Charm City living with distinct neighborhoods, world-class harbor, and Chesapeake Bay access
 - **Bethesda, MD** (slug `bethesda`, city_id 47): NIH campus, Walter Reed, Red Line lifestyle
 - **Boston, MA** (slug `boston`, city_id 39): Cobblestones meet CRISPR, harbor meets Kendall, T connects all

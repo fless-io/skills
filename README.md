@@ -23,6 +23,7 @@ the production API.
 | Athens, GA |  |
 | Atlanta, GA |  |
 | Augusta, GA |  |
+| Austin, TX |  |
 | Baltimore, MD |  |
 | Bethesda, MD |  |
 | Boston, MA |  |
