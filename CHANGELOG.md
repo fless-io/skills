@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.58.0 (2026-12-20) fless-apartment-hunt
+- Coverage sync release: denver-co now live; listing copy changed (tagline/name/state).
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.64.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.57.0 (2026-12-14) fless-apartment-hunt
 - Tools release: Agent-managed API keys (list_api_keys, create_api_key, revoke_api_key) and skill_version backwards compatibility for older skills.
 - CITIES.md + all README city tables + package descriptions regenerated
