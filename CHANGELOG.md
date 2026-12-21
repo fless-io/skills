@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.62.0 (2026-12-21) fless-apartment-hunt
+- Coverage sync release: Columbus Ohio is now Columbus; the Georgia city is Columbus Georgia.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.68.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.61.0 (2026-12-20) fless-apartment-hunt
 - Coverage sync release: columbus-oh now live.
 - CITIES.md + all README city tables + package descriptions regenerated

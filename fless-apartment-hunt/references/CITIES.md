@@ -28,8 +28,8 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Chicago, IL** (slug `chicago`, city_id 3): Big-city energy, neighborhood soul
 - **Clearwater, FL** (slug `clearwater-fl`, city_id 114): Gulf-side breezes and sunset piers define coastal living
 - **Columbia, SC** (slug `columbia`, city_id 78): Three rivers, one campus, famously hot capital
-- **Columbus, GA** (slug `columbus`, city_id 70): Urban whitewater, RiverWalk views, Fort Moore neighbors
-- **Columbus Ohio, OH** (slug `columbus-oh`, city_id 122): Scioto valley capital with campus energy and craft
+- **Columbus, OH** (slug `columbus-oh`, city_id 122): Scioto valley capital with campus energy and craft
+- **Columbus Georgia, GA** (slug `columbus`, city_id 70): Urban whitewater, RiverWalk views, Fort Moore neighbors
 - **Dallas, TX** (slug `dallas`, city_id 88): Oil money skyline, arts district, taco trail Texas
 - **Daytona Beach, FL** (slug `daytona-beach`, city_id 56): Home of the 500, miles of drivable beach
 - **Denver, CO** (slug `denver-co`, city_id 119): Sunlit apartments, trails, breweries, and mountain views nearby

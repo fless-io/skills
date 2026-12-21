@@ -40,8 +40,8 @@ the production API.
 | Chicago, IL |  |
 | Clearwater, FL |  |
 | Columbia, SC |  |
-| Columbus, GA |  |
-| Columbus Ohio, OH |  |
+| Columbus, OH |  |
+| Columbus Georgia, GA |  |
 | Dallas, TX |  |
 | Daytona Beach, FL |  |
 | Denver, CO |  |
