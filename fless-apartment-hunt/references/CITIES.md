@@ -29,7 +29,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Clearwater, FL** (slug `clearwater-fl`, city_id 114): Gulf-side breezes and sunset piers define coastal living
 - **Columbia, SC** (slug `columbia`, city_id 78): Three rivers, one campus, famously hot capital
 - **Columbus, OH** (slug `columbus-oh`, city_id 122): Scioto valley capital with campus energy and craft
-- **Columbus Georgia, GA** (slug `columbus`, city_id 70): Urban whitewater, RiverWalk views, Fort Moore neighbors
+- **Columbus, GA** (slug `columbus`, city_id 70): Urban whitewater, RiverWalk views, Fort Moore neighbors
 - **Dallas, TX** (slug `dallas`, city_id 88): Oil money skyline, arts district, taco trail Texas
 - **Daytona Beach, FL** (slug `daytona-beach`, city_id 56): Home of the 500, miles of drivable beach
 - **Denver, CO** (slug `denver-co`, city_id 119): Sunlit apartments, trails, breweries, and mountain views nearby
@@ -37,6 +37,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Ellicott City, MD** (slug `ellicott-city-md`, city_id 97): Historic Main Street tucked into Patapsco Valley hills
 - **Fairfax, VA** (slug `fairfax-va`, city_id 93): Historic courthouse square amid tree-lined Northern Virginia neighborhoods
 - **Fort Lauderdale, FL** (slug `fort-lauderdale`, city_id 40): Canals, yachts, Las Olas Boulevard, waterfront living
+- **Fort Worth, TX** (slug `fort-worth-tx`, city_id 123): Old West grit meets arts district refinement
 - **Frederick, MD** (slug `frederick`, city_id 14): Clustered spires, Carroll Creek trails, Catoctin foothills
 - **Frisco, TX** (slug `frisco-tx`, city_id 106): Starwood streets near Stonebriar shopping and North Texas sports
 - **Gainesville, FL** (slug `gainesville-fl`, city_id 111): Oak-canopied neighborhoods, lakes, and college-town energy

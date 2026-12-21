@@ -41,7 +41,7 @@ the production API.
 | Clearwater, FL |  |
 | Columbia, SC |  |
 | Columbus, OH |  |
-| Columbus Georgia, GA |  |
+| Columbus, GA |  |
 | Dallas, TX |  |
 | Daytona Beach, FL |  |
 | Denver, CO |  |
@@ -49,6 +49,7 @@ the production API.
 | Ellicott City, MD |  |
 | Fairfax, VA |  |
 | Fort Lauderdale, FL |  |
+| Fort Worth, TX |  |
 | Frederick, MD |  |
 | Frisco, TX |  |
 | Gainesville, FL |  |
