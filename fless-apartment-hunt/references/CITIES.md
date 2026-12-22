@@ -75,6 +75,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Philadelphia, PA** (slug `philadelphia`, city_id 38): Row homes, mural miles, legendary hoagies
 - **Phoenix, AZ** (slug `phoenix`, city_id 76): Sonoran sprawl, mountain views, endless summer days
 - **Pittsburgh, PA** (slug `pittsburgh`, city_id 37): Three rivers, hundreds of bridges, home
+- **Port St. Lucie, FL** (slug `port-st-lucie-fl`, city_id 126): Sun-drenched river living with a relaxed coastal rhythm
 - **Queens, NY** (slug `queens`, city_id 87): Borough of 190 nations, endless neighborhoods to call home
 - **Raleigh, NC** (slug `raleigh`, city_id 36): Oak shaded streets, Research Triangle pace
 - **Reno, NV** (slug `reno`, city_id 65): High desert river city, Tahoe minutes away

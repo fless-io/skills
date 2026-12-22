@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.66.0 (2026-12-21) fless-apartment-hunt
+- Coverage sync release: port-st-lucie-fl now live.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.72.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.65.0 (2026-12-21) fless-apartment-hunt
 - Coverage sync release: fort-myers-fl now live.
 - CITIES.md + all README city tables + package descriptions regenerated

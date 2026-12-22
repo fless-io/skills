@@ -87,6 +87,7 @@ the production API.
 | Philadelphia, PA |  |
 | Phoenix, AZ |  |
 | Pittsburgh, PA |  |
+| Port St. Lucie, FL |  |
 | Queens, NY |  |
 | Raleigh, NC |  |
 | Reno, NV |  |
