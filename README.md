@@ -49,6 +49,7 @@ the production API.
 | Ellicott City, MD |  |
 | Fairfax, VA |  |
 | Fort Lauderdale, FL |  |
+| Fort Myers, FL |  |
 | Fort Worth, TX |  |
 | Frederick, MD |  |
 | Frisco, TX |  |

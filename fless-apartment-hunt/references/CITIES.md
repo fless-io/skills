@@ -37,6 +37,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Ellicott City, MD** (slug `ellicott-city-md`, city_id 97): Historic Main Street tucked into Patapsco Valley hills
 - **Fairfax, VA** (slug `fairfax-va`, city_id 93): Historic courthouse square amid tree-lined Northern Virginia neighborhoods
 - **Fort Lauderdale, FL** (slug `fort-lauderdale`, city_id 40): Canals, yachts, Las Olas Boulevard, waterfront living
+- **Fort Myers, FL** (slug `fort-myers-fl`, city_id 125): Where Gulf Coast breezes drift up the Caloosahatchee
 - **Fort Worth, TX** (slug `fort-worth-tx`, city_id 123): Old West grit meets arts district refinement
 - **Frederick, MD** (slug `frederick`, city_id 14): Clustered spires, Carroll Creek trails, Catoctin foothills
 - **Frisco, TX** (slug `frisco-tx`, city_id 106): Starwood streets near Stonebriar shopping and North Texas sports
