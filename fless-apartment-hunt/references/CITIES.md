@@ -8,6 +8,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Alpharetta, GA** (slug `alpharetta-ga`, city_id 115): North Georgia tech corridor with relaxed suburban charm
 - **Annapolis, MD** (slug `annapolis`, city_id 13): Naval Academy backyard, Chesapeake Bay sailing
 - **Arlington, VA** (slug `arlington`, city_id 18): DC-adjacent urban living with unmatched Metro transit, nightlife, and career access
+- **Ashburn, VA** (slug `ashburn`, city_id 41): Data center capital, suburban roots, trailside living
 - **Athens, GA** (slug `athens-ga`, city_id 109): From Baxter to Skyline music drifts over green hills
 - **Atlanta, GA** (slug `atlanta`, city_id 31): City in a forest, Peachtree connects everything
 - **Augusta, GA** (slug `augusta-ga`, city_id 104): Magnolia shade, Savannah Riverfront living, the Masters legacy nearby
