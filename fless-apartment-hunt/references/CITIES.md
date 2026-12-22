@@ -81,6 +81,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Richmond, VA** (slug `richmond`, city_id 19): Virginia's capital city: historic charm, riverfront living, and a booming food scene
 - **Roanoke, VA** (slug `roanoke-va`, city_id 110): Blue Ridge city apartments by river, rail, and mountains
 - **Rockville, MD** (slug `rockville`, city_id 27): Live central to DC from King Farm to West Side
+- **San Antonio, TX** (slug `san-antonio-tx`, city_id 124): Sun-soaked limestone and cypress-lined riverbanks
 - **San Diego, CA** (slug `san-diego`, city_id 73): Surf mornings, burrito runs, endless perfect weather
 - **Santa Clara, CA** (slug `santa-clara`, city_id 74): The heart of Silicon Valley living
 - **Sarasota, FL** (slug `sarasota-fl`, city_id 105): Bayfront living near Gulf Coast beaches and island neighborhoods
