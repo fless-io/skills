@@ -55,6 +55,7 @@ the production API.
 | Frisco, TX |  |
 | Gainesville, FL |  |
 | Gaithersburg, MD |  |
+| Gastonia, NC |  |
 | Germantown, MD |  |
 | Gilbert, AZ |  |
 | Glendale, AZ |  |
@@ -80,10 +81,14 @@ the production API.
 | Mesa, AZ |  |
 | Miami, FL |  |
 | Miami Beach, FL |  |
+| Middle River, MD |  |
+| Midlothian, VA |  |
 | Naples, FL |  |
 | Nashville, TN |  |
 | Norfolk, VA |  |
+| North Port, FL |  |
 | Orlando, FL |  |
+| Parkville, MD |  |
 | Philadelphia, PA |  |
 | Phoenix, AZ |  |
 | Pittsburgh, PA |  |
@@ -94,14 +99,18 @@ the production API.
 | Reston, VA |  |
 | Richmond, VA |  |
 | Roanoke, VA |  |
+| Rock Hill, SC |  |
 | Rockville, MD |  |
 | San Antonio, TX |  |
 | San Diego, CA |  |
+| Sanford, FL |  |
 | Santa Clara, CA |  |
 | Sarasota, FL |  |
 | Savannah, GA |  |
+| Severn, MD |  |
 | Silver Spring, MD |  |
 | St. Petersburg, FL |  |
+| Sterling, VA |  |
 | Suffolk, VA |  |
 | Tallahassee, FL |  |
 | Tampa, FL |  |
@@ -111,6 +120,7 @@ the production API.
 | Washington, DC |  |
 | West Palm Beach, FL |  |
 | Williamsburg, VA |  |
+| Woodbridge, VA |  |
 
 <!-- city-coverage:end -->
 
