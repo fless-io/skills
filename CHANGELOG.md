@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.71.0 (2026-12-23) fless-apartment-hunt
+- Tools release: account email guidance: create_account asks for a real renter email and warns on placeholder addresses.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.77.0).
+- Tool descriptions changed: create_account.
+
 ## 2.70.0 (2026-12-23) fless-apartment-hunt
 - Coverage sync release: columbia-md now live.
 - CITIES.md + all README city tables + package descriptions regenerated
