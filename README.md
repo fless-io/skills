@@ -41,6 +41,7 @@ the production API.
 | Chicago, IL |  |
 | Clearwater, FL |  |
 | Columbia, SC |  |
+| Columbia, MD |  |
 | Columbus, OH |  |
 | Columbus, GA |  |
 | Dallas, TX |  |

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.69.0 (2026-12-23) fless-apartment-hunt
+- Coverage sync release: columbia-md now live; listing copy changed (tagline/name/state).
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.75.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.68.0 (2026-12-22) fless-apartment-hunt
 - Coverage sync release: ashburn now live.
 - CITIES.md + all README city tables + package descriptions regenerated
