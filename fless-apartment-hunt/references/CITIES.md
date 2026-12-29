@@ -1,6 +1,6 @@
 # City coverage (auto-generated from https://fless.io/api/v1/cities/listing)
 
-Fless currently operates in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Massachusetts / Maryland / North Carolina / Nevada / New York / Ohio / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
+Fless currently operates in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Louisiana / Massachusetts / Maryland / North Carolina / Nevada / New York / Ohio / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
 
 ## Live now (hunts can start)
 
@@ -98,6 +98,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Sarasota, FL** (slug `sarasota-fl`, city_id 105): Bayfront living near Gulf Coast beaches and island neighborhoods
 - **Savannah, GA** (slug `savannah`, city_id 81): Historic squares beneath moss draped live oaks
 - **Severn, MD** (slug `severn`, city_id 48): Fort Meade neighbor, BWI close, Baltimore DC commute
+- **Shreveport, LA** (slug `shreveport-la`, city_id 128): Apartments and neighborhood guides across Shreveport, Louisiana.
 - **Silver Spring, MD** (slug `silver-spring`, city_id 28): Urban charm meets nature near DC
 - **St. Petersburg, FL** (slug `st-petersburg`, city_id 83): Bay breezes, mural miles, endless sunshine
 - **Sterling, VA** (slug `sterling`, city_id 42): Tech corridor homes near Dulles and Great Falls
