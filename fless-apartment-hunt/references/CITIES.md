@@ -13,6 +13,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Athens, GA** (slug `athens-ga`, city_id 109): From Baxter to Skyline music drifts over green hills
 - **Atlanta, GA** (slug `atlanta`, city_id 31): City in a forest, Peachtree connects everything
 - **Augusta, GA** (slug `augusta-ga`, city_id 104): Magnolia shade, Savannah Riverfront living, the Masters legacy nearby
+- **Aurora, CO** (slug `aurora-co`, city_id 131): Where high plains meet golden foothills
 - **Austin, TX** (slug `austin-tx`, city_id 120): Where Hill Country meets live music and lakeside patios
 - **Baltimore, MD** (slug `baltimore`, city_id 24): Charm City living with distinct neighborhoods, world-class harbor, and Chesapeake Bay access
 - **Bethesda, MD** (slug `bethesda`, city_id 47): NIH campus, Walter Reed, Red Line lifestyle
@@ -61,6 +62,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Kissimmee, FL** (slug `kissimmee`, city_id 54): Lake Toho bass, theme park minutes, real Florida
 - **Knoxville, TN** (slug `knoxville-tn`, city_id 89): Tennessee River apartments with Smoky Mountain foothill views
 - **Lakeland, FL** (slug `lakeland-fl`, city_id 113): Lakeside apartments near citrus groves and historic Munn Park
+- **Lakewood, CO** (slug `lakewood-co`, city_id 132): Suburban trails at the base of the Rockies
 - **Las Vegas, NV** (slug `las-vegas-nv`, city_id 98): Desert apartments framed by mountains and neon nights
 - **Leesburg, VA** (slug `leesburg`, city_id 6): Historic charm meets modern convenience in Loudoun County, 35 miles west of DC.
 - **Macon, GA** (slug `macon-ga`, city_id 92): Ocmulgee riverside neighborhoods shaped by Southern music history

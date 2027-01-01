@@ -25,6 +25,7 @@ the production API.
 | Athens, GA |  |
 | Atlanta, GA |  |
 | Augusta, GA |  |
+| Aurora, CO |  |
 | Austin, TX |  |
 | Baltimore, MD |  |
 | Bethesda, MD |  |
@@ -73,6 +74,7 @@ the production API.
 | Kissimmee, FL |  |
 | Knoxville, TN |  |
 | Lakeland, FL |  |
+| Lakewood, CO |  |
 | Las Vegas, NV |  |
 | Leesburg, VA |  |
 | Macon, GA |  |
