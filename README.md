@@ -34,6 +34,7 @@ the production API.
 | Brooklyn, NY |  |
 | Burlington, NC |  |
 | Cape Coral, FL |  |
+| Centennial, CO |  |
 | Chandler, AZ |  |
 | Charleston, SC |  |
 | Charlotte, NC |  |

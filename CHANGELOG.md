@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.79.0 (2027-01-01) fless-apartment-hunt
+- Coverage sync release: centennial-co now live.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.85.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.78.0 (2027-01-01) fless-apartment-hunt
 - Coverage sync release: lakewood-co now live.
 - CITIES.md + all README city tables + package descriptions regenerated
