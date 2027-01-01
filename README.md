@@ -20,6 +20,7 @@ the production API.
 | Alpharetta, GA |  |
 | Annapolis, MD |  |
 | Arlington, VA |  |
+| Arvada, CO |  |
 | Ashburn, VA |  |
 | Athens, GA |  |
 | Atlanta, GA |  |

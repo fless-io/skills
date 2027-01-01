@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.75.0 (2027-01-01) fless-apartment-hunt
+- Coverage and tools release: arvada-co now live; listing copy changed (tagline/name/state).
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.81.0).
+- Tools added: accept_hunt_offer, list_hunt_offers, reject_hunt_offer.
+
 ## 2.74.0 (2026-12-29) fless-apartment-hunt
 - Coverage sync release: toledo-oh now live.
 - CITIES.md + all README city tables + package descriptions regenerated
