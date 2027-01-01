@@ -123,6 +123,7 @@ the production API.
 | Tallahassee, FL |  |
 | Tampa, FL |  |
 | Tempe, AZ |  |
+| Thornton, CO |  |
 | Toledo, OH |  |
 | Towson, MD |  |
 | Virginia Beach, VA |  |

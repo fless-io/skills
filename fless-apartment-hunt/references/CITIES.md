@@ -111,6 +111,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Tallahassee, FL** (slug `tallahassee-fl`, city_id 118): Red clay hills, old oaks, capital and college town
 - **Tampa, FL** (slug `tampa`, city_id 34): Sun, sand, and city living by the bay
 - **Tempe, AZ** (slug `tempe-az`, city_id 112): ASU energy, Salt River trails, and desert vistas
+- **Thornton, CO** (slug `thornton-co`, city_id 135): Quiet plains neighborhoods beneath the Front Range
 - **Toledo, OH** (slug `toledo-oh`, city_id 129): Apartments and neighborhood guides across Toledo, Ohio.
 - **Towson, MD** (slug `towson`, city_id 46): Campus energy, downtown high-rises, tree-lined streets
 - **Virginia Beach, VA** (slug `virginia-beach`, city_id 23): Coastal Virginia living: beachfront apartments, boardwalks, and ocean breezes
