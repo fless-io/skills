@@ -129,6 +129,7 @@ the production API.
 | Virginia Beach, VA |  |
 | Washington, DC |  |
 | West Palm Beach, FL |  |
+| Westminster, CO |  |
 | Williamsburg, VA |  |
 | Woodbridge, VA |  |
 
