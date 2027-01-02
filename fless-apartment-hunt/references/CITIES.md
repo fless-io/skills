@@ -35,6 +35,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Columbia, MD** (slug `columbia-md`, city_id 127): Village centers nestled among wooded hills and streams
 - **Columbus, OH** (slug `columbus-oh`, city_id 122): Scioto valley capital with campus energy and craft
 - **Columbus, GA** (slug `columbus`, city_id 70): Urban whitewater, RiverWalk views, Fort Moore neighbors
+- **Corpus Christi, TX** (slug `corpus-christi-tx`, city_id 138): Coastal living where the bay meets island breezes
 - **Dallas, TX** (slug `dallas`, city_id 88): Oil money skyline, arts district, taco trail Texas
 - **Daytona Beach, FL** (slug `daytona-beach`, city_id 56): Home of the 500, miles of drivable beach
 - **Denver, CO** (slug `denver-co`, city_id 119): Sunlit apartments, trails, breweries, and mountain views nearby

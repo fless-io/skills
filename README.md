@@ -47,6 +47,7 @@ the production API.
 | Columbia, MD |  |
 | Columbus, OH |  |
 | Columbus, GA |  |
+| Corpus Christi, TX |  |
 | Dallas, TX |  |
 | Daytona Beach, FL |  |
 | Denver, CO |  |
