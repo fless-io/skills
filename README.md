@@ -10,7 +10,7 @@ hand the human a link that pre-fills the entire hunt form.
 
 <!-- city-coverage:start -->
 
-Fless currently runs apartment hunts in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Louisiana / Massachusetts / Maryland / North Carolina / Nevada / New York / Ohio / Pennsylvania / South Carolina / Tennessee / Texas / Virginia**.
+Fless currently runs apartment hunts in **Arizona / California / Colorado / District of Columbia / Florida / Georgia / Illinois / Louisiana / Massachusetts / Maryland / North Carolina / Nevada / New York / Ohio / Pennsylvania / South Carolina / Tennessee / Texas / Virginia / Washington**.
 The authoritative live list is [fless-apartment-hunt/references/CITIES.md](fless-apartment-hunt/references/CITIES.md), auto-generated from
 the production API.
 
@@ -117,6 +117,7 @@ the production API.
 | Santa Clara, CA |  |
 | Sarasota, FL |  |
 | Savannah, GA |  |
+| Seattle, WA |  |
 | Severn, MD |  |
 | Shreveport, LA |  |
 | Silver Spring, MD |  |
