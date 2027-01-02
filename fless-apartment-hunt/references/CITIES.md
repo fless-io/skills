@@ -60,6 +60,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Jacksonville, FL** (slug `jacksonville`, city_id 32): Ortega to Duval, river to beach
 - **Kernersville, NC** (slug `kernersville`, city_id 61): Crossroads living between Greensboro and Winston Salem
 - **Key Biscayne, FL** (slug `key-biscayne`, city_id 59): Island village where golf carts outnumber cars
+- **Killeen, TX** (slug `killeen-tx`, city_id 137): Central Texas living near Fort Hood
 - **Kissimmee, FL** (slug `kissimmee`, city_id 54): Lake Toho bass, theme park minutes, real Florida
 - **Knoxville, TN** (slug `knoxville-tn`, city_id 89): Tennessee River apartments with Smoky Mountain foothill views
 - **Lakeland, FL** (slug `lakeland-fl`, city_id 113): Lakeside apartments near citrus groves and historic Munn Park

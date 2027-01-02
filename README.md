@@ -72,6 +72,7 @@ the production API.
 | Jacksonville, FL |  |
 | Kernersville, NC |  |
 | Key Biscayne, FL |  |
+| Killeen, TX |  |
 | Kissimmee, FL |  |
 | Knoxville, TN |  |
 | Lakeland, FL |  |
