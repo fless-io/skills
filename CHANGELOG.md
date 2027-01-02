@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.88.0 (2027-01-02) fless-apartment-hunt
+- Coverage sync release: los-angeles-ca now live.
+- CITIES.md + all README city tables + package descriptions regenerated
+  from the production API (auto release pipeline; no hand-edited lists).
+- fless-mcp package metadata refresh (1.94.0).
+- No MCP tool behavior changes - data + copy sync only.
+
 ## 2.87.0 (2027-01-02) fless-apartment-hunt
 - Coverage sync release: seattle-wa now live.
 - CITIES.md + all README city tables + package descriptions regenerated

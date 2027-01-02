@@ -70,6 +70,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Las Vegas, NV** (slug `las-vegas-nv`, city_id 98): Desert apartments framed by mountains and neon nights
 - **Leesburg, VA** (slug `leesburg`, city_id 6): Historic charm meets modern convenience in Loudoun County, 35 miles west of DC.
 - **Littleton, CO** (slug `littleton-co`, city_id 134): Park-lined neighborhoods beneath the Rocky Mountain foothills
+- **Los Angeles, CA** (slug `los-angeles-ca`, city_id 142): Sun-drenched sprawl from the ocean to the hills
 - **Macon, GA** (slug `macon-ga`, city_id 92): Ocmulgee riverside neighborhoods shaped by Southern music history
 - **Manhattan, NY** (slug `manhattan`, city_id 72): Skyline canyons, Central Park heart, 24/7 energy
 - **Marietta, GA** (slug `marietta-ga`, city_id 90): Historic square, Kennesaw Mountain trails, leafy neighborhood charm
