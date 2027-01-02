@@ -58,6 +58,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Hampton, VA** (slug `hampton`, city_id 22): Waterfront Hampton Roads living with deep history and coastal charm
 - **Henderson, NV** (slug `henderson-nv`, city_id 99): Red Rock views and desert foothill living
 - **Houston, TX** (slug `houston`, city_id 75): Bayou city, energy capital, global kitchen, no zoning
+- **Irving, TX** (slug `irving-tx`, city_id 139): Suburban Texas living near Dallas with lakefront calm
 - **Jacksonville, FL** (slug `jacksonville`, city_id 32): Ortega to Duval, river to beach
 - **Kernersville, NC** (slug `kernersville`, city_id 61): Crossroads living between Greensboro and Winston Salem
 - **Key Biscayne, FL** (slug `key-biscayne`, city_id 59): Island village where golf carts outnumber cars

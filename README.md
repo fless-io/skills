@@ -70,6 +70,7 @@ the production API.
 | Hampton, VA |  |
 | Henderson, NV |  |
 | Houston, TX |  |
+| Irving, TX |  |
 | Jacksonville, FL |  |
 | Kernersville, NC |  |
 | Key Biscayne, FL |  |
