@@ -110,6 +110,7 @@ Fless currently operates in **Arizona / California / Colorado / District of Colu
 - **Silver Spring, MD** (slug `silver-spring`, city_id 28): Urban charm meets nature near DC
 - **St. Petersburg, FL** (slug `st-petersburg`, city_id 83): Bay breezes, mural miles, endless sunshine
 - **Sterling, VA** (slug `sterling`, city_id 42): Tech corridor homes near Dulles and Great Falls
+- **Stockton, CA** (slug `stockton-ca`, city_id 140): River port living surrounded by Central Valley farmland
 - **Suffolk, VA** (slug `suffolk`, city_id 82): Peanut country beside the Great Dismal Swamp
 - **Tallahassee, FL** (slug `tallahassee-fl`, city_id 118): Red clay hills, old oaks, capital and college town
 - **Tampa, FL** (slug `tampa`, city_id 34): Sun, sand, and city living by the bay

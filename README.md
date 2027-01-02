@@ -122,6 +122,7 @@ the production API.
 | Silver Spring, MD |  |
 | St. Petersburg, FL |  |
 | Sterling, VA |  |
+| Stockton, CA |  |
 | Suffolk, VA |  |
 | Tallahassee, FL |  |
 | Tampa, FL |  |
